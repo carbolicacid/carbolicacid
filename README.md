@@ -24,5 +24,4 @@ Python · C · C++ · Assembly · Verilog
 ## Contact
 
 - Email: [rafayetahammad3756@gmail.com](mailto:rafayetahammad3756@gmail.com)
-- LinkedIn: [rafayet-ahammad](https://www.linkedin.com/in/rafayet-ahammad-8292b1285)
-- Facebook: [rafayet.ahammad](https://www.facebook.com/rafayet.ahammad)
+
